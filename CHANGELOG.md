@@ -10,6 +10,8 @@
 - New intent `signin/taken-name-kept`: signing up with a name that is taken doesn't give away the account. The shop uses it.
 - `claim-check start <pack> --adapter python` (or `node`) writes the claims file and an adapter to fill in. An unfinished
   adapter can't pass. It takes several packs and intents at once.
+- A [guide for AI agents](docs/for-agents.md): fit, install, exit codes and JSON. The first score on bugs of real projects:
+  [12 of 30 noticed](docs/evidence.md).
 - `claim-check suggest` also takes a file with the request, and says so when nothing fits. Parts of a bigger intent are no
   longer listed twice.
 - A mistake in an adapter, such as a wrong name, no longer counts as a refusal in `core/setting-unknown-refused` and
